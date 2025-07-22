@@ -7,11 +7,11 @@ This is the reference guide for coral8 v0.0.4.
 
 `coral8` is a zero-configuration CLI for:
 
-* **connect**: register files (`.csv`, `.json`, `.yaml`, `.xlsx`, `.py`, `.txt`)
-* **import**: preview a connected file’s type
-* **list**: display all connected aliases
-* **inject**: extract functions or classes from Python files
-* **clear**: remove one or all connections
+* **bridge**: register files (`.csv`, `.json`, `.yaml`, `.xlsx`, `.py`, `.txt`)
+* **peek**: preview a connected file’s type
+* **vault**: display all connected aliases
+* **graft**: extract functions or classes from Python files
+* **scrub**: remove one or all connections
 
 ## Installation
 
@@ -37,47 +37,47 @@ Options:
   --help                 Show help
 
 Commands:
-  connect    Register a file under an alias
-  import     Preview a connected file
-  list       Show connected aliases
-  inject     Extract code from a Python file
-  clear      Remove one or all aliases
+  bridge     Register a file under an alias
+  peek       Preview a connected file
+  vault      Show connected aliases
+  graft      Extract code from a Python file
+  scrub      Remove one or all aliases
 ```
 
-### connect
+### bridge
 
 ```
-coral8 connect <path> [--alias <name>]
+coral8 bridge <path> [--alias <name>]
 ```
 
 * `<path>`: file path
 * `--alias`: optional name (default: filename stem)
 
-### import
+### peek
 
 ```
-coral8 import <alias>
+coral8 peek <alias>
 ```
 
-### list
+### vault
 
 ```
-coral8 list
+coral8 vault
 ```
 
-### inject
+### graft
 
 ```
-coral8 inject <file> <symbol>
+coral8 graft <file> <symbol>
 ```
 
 * `<file>`: Python file
 * `<symbol>`: function or class name
 
-### clear
+### scrub
 
 ```
-coral8 clear <alias> | all
+coral8 scrub <alias> | all
 ```
 
 ## Changelog v0.0.4
@@ -88,7 +88,7 @@ coral8 clear <alias> | all
 
 ## Roadmap
 
-* **v0.5.0**: simple `export` command
+* **v0.5.5**: simple `export` command
 * **v0.6.0**: overwrite prompts, YAML support
 * **v1.0.0**: merge command, interactive registry management
 
