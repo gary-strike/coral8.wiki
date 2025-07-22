@@ -86,12 +86,6 @@ coral8 scrub <alias> | all
 * Commands: connect, import, list, inject, clear
 * No additional features or plugins
 
-## Roadmap
-
-* **v0.5.5**: simple `export` command
-* **v0.6.0**: overwrite prompts, YAML support
-* **v1.0.0**: merge command, interactive registry management
-
 ## Contributing
 
 1. Fork the repo
